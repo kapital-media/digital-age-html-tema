@@ -1,0 +1,10 @@
+<!-- PARÇA: card-grid.html → template-parts/card-grid.php · orta kart (görsel üstte) -->
+<article class="da-card da-card--grid da-reveal">
+  <div class="da-media{{media_mod}}">{{img}}{{#if adv}}<span class="da-adv" lang="en">Advertorial</span>{{/if adv}}</div><!-- the_post_thumbnail('da-16x9-md') -->
+  <div class="da-card__body">
+    <a class="da-tag" href="{{cat_url}}">{{cat}}</a>
+    <{{h}} class="da-card__title"><a class="da-card__link" href="{{url}}">{{title}}</a></{{h}}>
+    {{#if show_excerpt}}<p class="da-card__excerpt da-clamp-3">{{excerpt}}</p>{{/if show_excerpt}}
+    <p class="da-meta"><time datetime="{{date_iso}}">{{date}}</time><a href="{{author_url}}">{{author}}</a></p>
+  </div>
+</article>

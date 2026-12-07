@@ -1,0 +1,9 @@
+<!-- PARÇA: card-author.html → template-parts/card-author.php · yazar kartı (siyah-beyaz portre, hover'da renklenir) -->
+<article class="da-author-card">
+  <div class="da-author-card__img">{{img}}</div><!-- get_avatar($user_id, 400) ya da ACF 'da_portrait' -->
+  <div>
+    <h3 class="da-author-card__name"><a class="da-card__link" href="{{url}}">{{name}}</a></h3><!-- get_author_posts_url() · display_name -->
+    <p class="da-author-card__role da-mt-8">{{role}}</p><!-- get_the_author_meta('da_title') -->
+  </div>
+  {{#if last}}<p class="da-author-card__last"><span>Son yazı</span>{{last}}</p>{{/if last}}<!-- en son yazısının başlığı (anasayfa şeridinde gösterilmez) -->
+</article>

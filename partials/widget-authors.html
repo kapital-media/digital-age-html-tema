@@ -1,0 +1,8 @@
+<!-- PARÇA: widget-authors.html → template-parts/widget-authors.php · .widget (sidebar-home) — get_users(['role__in'=>['author'],'has_published_posts'=>['post']]) + her yazarın son yazısı (get_posts(['author'=>$id,'numberposts'=>1])) -->
+<section class="widget da-widget-authors" aria-labelledby="{{wid}}-t">
+  <h2 class="da-widget-title" id="{{wid}}-t"><span>Yazarlardan</span></h2>
+  <ul class="da-authorlist">
+    {{list}}
+  </ul>
+  <a class="da-link-arrow da-mt-16" href="{{base}}authors.html">Tüm yazarlar {{icon_arrow}}</a>
+</section>

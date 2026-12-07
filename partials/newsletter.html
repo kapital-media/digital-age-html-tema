@@ -1,0 +1,22 @@
+<!-- PARÇA: newsletter.html → template-parts/newsletter.php · bülten kutusu ("+" köşeler, mor ışık lekesi) -->
+<div class="da-newsletter-wrap da-corners{{nl_mod_wrap}}">
+<div class="da-newsletter{{nl_mod}}">
+  <div>
+    <p class="da-eyebrow">E-bülten</p>
+    <h2 class="da-newsletter__title" id="{{nl_id}}-t">Öne çıkan haberler <span style="white-space:nowrap">e-postanızda</span></h2>
+    <p class="da-newsletter__text">Teknoloji, kültür ve iş dünyasından günün en önemli haberleri tek e-postada. Reklamsız, tek tıkla ayrılabilirsiniz.</p>
+  </div>
+  <!-- Form eylemi: e-bülten sağlayıcısının (ör. Mailchimp/Brevo) uç noktası; nonce + admin-post.php -->
+  <form class="da-newsletter__form" action="#" method="post" novalidate data-newsletter aria-labelledby="{{nl_id}}-t">
+    <div class="da-field">
+      <label class="da-label" for="{{nl_id}}-email">E-posta adresiniz</label>
+      <div class="da-newsletter__row">
+        <input class="da-input" id="{{nl_id}}-email" type="email" name="email" inputmode="email" autocomplete="email" placeholder="ad@ornek.com" required>
+        <button class="da-btn da-btn--primary" type="submit">Abone ol<span class="da-btn__arrow">{{icon_arrow}}</span></button>
+      </div>
+    </div>
+    <label class="da-check"><input type="checkbox" name="kvkk" required> <span><a href="{{base}}page.html">KVKK aydınlatma metnini</a> okudum, e-bülten gönderilmesine onay veriyorum.</span></label>
+    <p class="da-newsletter__msg" role="status" aria-live="polite"></p>
+  </form>
+</div>
+</div>

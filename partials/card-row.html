@@ -1,0 +1,10 @@
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row"{{row_attr}}>
+  <div class="da-media">{{img}}{{#if adv}}<span class="da-adv" lang="en">Advertorial</span>{{/if adv}}</div><!-- the_post_thumbnail('da-16x9-sm') -->
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="{{cat_url}}">{{cat}}</a><time datetime="{{date_iso}}">{{date}}</time><span>{{read}} dk</span></p>
+    <{{h}} class="da-card__title"><a class="da-card__link" href="{{url}}">{{title}}</a></{{h}}>
+    <p class="da-card__excerpt da-clamp-2">{{excerpt}}</p>
+    <p class="da-meta"><a href="{{author_url}}">{{author}}</a></p>
+  </div>
+</article>

@@ -1,0 +1,10 @@
+<!-- PARÇA: card-side.html → template-parts/card-side.php · küçük görsel solda (manşet sağ kolon) -->
+<article class="da-card da-card--side">
+  <div class="da-media">{{img}}{{#if adv}}<span class="da-adv" lang="en">Advertorial</span>{{/if adv}}</div><!-- the_post_thumbnail('da-16x9-sm') -->
+  <div class="da-card__body">
+    <a class="da-tag" href="{{cat_url}}">{{cat}}</a>
+    <{{h}} class="da-card__title da-clamp-3"><a class="da-card__link" href="{{url}}">{{title}}</a></{{h}}>
+    {{#if show_excerpt}}<p class="da-card__excerpt da-clamp-2">{{excerpt}}</p>{{/if show_excerpt}}<!-- the_excerpt() · 2 satır -->
+    <p class="da-meta"><time datetime="{{date_iso}}">{{date}}</time></p>
+  </div>
+</article>

@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<!-- PARÇA: header.html → header.php  (get_header()) -->
+<html lang="tr" data-theme="dark" data-ads="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>“yapay zekâ” arama sonuçları — Digital Age</title>
+<meta name="description" content="Digital Age arama sonuçları.">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2f2" media="(prefers-color-scheme: light)">
+
+<script>(function(){var h=document.documentElement;try{var t=localStorage.getItem('da-theme');if(!t){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}h.setAttribute('data-theme',t)}catch(e){}
+/* Reklam anlık aç/kapa: ?reklam=ac | kapat | sifirla — seçim bu tarayıcıda saklanır */
+try{var r=new URLSearchParams(location.search).get('reklam');if(r==='ac'||r==='kapat')localStorage.setItem('da-ads',r==='ac'?'on':'off');if(r==='sifirla')localStorage.removeItem('da-ads');var a=localStorage.getItem('da-ads');if(a)h.setAttribute('data-ads',a)}catch(e){}})();</script>
+
+<link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="assets/css/main.css?v=b0b3fdb4">
+<link rel="icon" href="assets/img/brand/digital-age-logo.png">
+<script src="assets/js/main.js?v=5578c60f" defer></script>
+
+</head>
+<body class="search search-results">
+
+<a class="da-skip" href="#icerik">İçeriğe geç</a>
+
+<div class="da-topbar">
+  <div class="da-frame da-wrap da-topbar__in">
+    <time class="da-topbar__date" datetime="2026-12-03">Çarşamba · 03 Aralık 2026</time>
+    <ul class="da-social" aria-label="Sosyal medya">
+  <li><a href="https://x.com/DigitalAge" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77zm-1.08 16.2h1.7L7.4 4.73H5.58z"/></svg></a></li>
+  <li><a href="https://www.linkedin.com/company/digital-age-turkiye" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg></a></li>
+  <li><a href="https://www.instagram.com/digitalagetr" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.youtube.com/@DigitalAgeTR" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.77-1.77C18.27 5 12 5 12 5s-6.27 0-7.83.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.77 1.77C5.73 19 12 19 12 19s6.27 0 7.83-.43a2.5 2.5 0 0 0 1.77-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></li>
+  <li><a href="https://www.facebook.com/digitalagetr" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.6c0-.8.2-1.35 1.38-1.35H17V2.15A21 21 0 0 0 14.6 2C12.25 2 10.6 3.45 10.6 6.1v2.4H8v3.4h2.6V22H14V11.9h2.75l.4-3.4z"/></svg></a></li>
+</ul>
+  </div>
+</div>
+
+<header class="da-header" id="masthead">
+  <div class="da-frame da-wrap da-header__in">
+    <a class="da-brand" href="index.html" rel="home" aria-label="Digital Age — Anasayfa">
+      <img class="da-brand__logo" src="assets/img/brand/digital-age-logo.png" width="88" height="88" alt="Digital Age">
+      <span class="da-brand__slogan" aria-hidden="true">Dijital çağın<br>yayını</span>
+    </a>
+
+    <nav class="da-nav" aria-label="Ana menü">
+      <ul class="menu" id="menu-primary">
+        <li class="menu-item menu-item-has-children">
+          <a href="category.html">Teknoloji</a>
+          <button class="da-subtoggle" type="button" aria-expanded="false" aria-controls="mega-teknoloji" aria-label="Teknoloji alt menüsü"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <div class="da-mega" id="mega-teknoloji">
+            <div class="da-mega__in">
+              <div class="da-mega__cats">
+                <p class="da-eyebrow">Alt kategoriler</p>
+                <ul class="sub-menu">
+                  <li class="menu-item"><a href="category.html">Uygulama &amp; Yazılım <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                  <li class="menu-item"><a href="category.html">Cihazlar <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                  <li class="menu-item"><a href="category.html">AI <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                  <li class="menu-item"><a href="category.html">Bilim <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                  <li class="menu-item"><a href="category.html">Uzay <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                  <li class="menu-item"><a href="category.html">Sosyal Medya <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                  <li class="menu-item"><a href="category.html">Mobil <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                  <li class="menu-item"><a href="category.html">Tasarım <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></li>
+                </ul>
+              </div>
+              <div class="da-mega__posts">
+                <p class="da-eyebrow">Teknoloji'de son haberler</p>
+                <div class="da-hl da-hl--3">
+                  <!-- PARÇA: card-grid.html → template-parts/card-grid.php · orta kart (görsel üstte) -->
+<article class="da-card da-card--grid da-reveal">
+  <div class="da-media"><img src="assets/img/sample/p154820-960.webp" srcset="assets/img/sample/p154820-480.webp 480w, assets/img/sample/p154820-960.webp 960w, assets/img/sample/p154820-1440.webp 1440w" sizes="300px" width="960" height="540" alt="Spotify sakladı, bir geliştirici “ses ikizini” aramaya başladı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <a class="da-tag" href="category.html">Teknoloji</a>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Spotify sakladı, bir geliştirici “ses ikizini” aramaya başladı</a></h3>
+
+    <p class="da-meta"><time datetime="2026-12-03T13:54:25+03:00">03.12.2026</time><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-grid.html → template-parts/card-grid.php · orta kart (görsel üstte) -->
+<article class="da-card da-card--grid da-reveal">
+  <div class="da-media"><img src="assets/img/sample/p154803-960.webp" srcset="assets/img/sample/p154803-480.webp 480w, assets/img/sample/p154803-960.webp 960w" sizes="300px" width="960" height="540" alt="Herkes milyoner olacak ama bir şartla" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <a class="da-tag" href="category.html">AI</a>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Herkes milyoner olacak ama bir şartla</a></h3>
+
+    <p class="da-meta"><time datetime="2026-12-02T15:32:02+03:00">02.12.2026</time><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-grid.html → template-parts/card-grid.php · orta kart (görsel üstte) -->
+<article class="da-card da-card--grid da-reveal">
+  <div class="da-media"><img src="assets/img/sample/p154794-960.webp" srcset="assets/img/sample/p154794-480.webp 480w, assets/img/sample/p154794-960.webp 960w" sizes="300px" width="960" height="540" alt="Meta gözlükleri Mercedes’in kabinine giriyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <a class="da-tag" href="category.html">Teknoloji</a>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Meta gözlükleri Mercedes’in kabinine giriyor</a></h3>
+
+    <p class="da-meta"><time datetime="2026-12-02T09:25:51+03:00">02.12.2026</time><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="menu-item menu-item-has-children da-has-dropdown">
+          <a href="category.html">Kültür</a>
+          <button class="da-subtoggle" type="button" aria-expanded="false" aria-controls="sub-kultur" aria-label="Kültür alt menüsü"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="sub-menu da-dropdown" id="sub-kultur">
+<li class="menu-item"><a href="category.html">Film</a></li>
+<li class="menu-item"><a href="category.html">Müzik</a></li>
+<li class="menu-item"><a href="category.html">Oyun</a></li>
+<li class="menu-item"><a href="category.html">TV</a></li>
+<li class="menu-item"><a href="category.html">Spor</a></li>
+<li class="menu-item menu-item-has-children"><a href="category.html" aria-haspopup="true">Etkinlikler <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></a>
+  <ul class="sub-menu"><li class="menu-item"><a href="category.html">Brand Week Istanbul</a></li><li class="menu-item"><a href="category.html">Digital Age Tech Summit</a></li><li class="menu-item"><a href="category.html">Sardis Ödülleri</a></li></ul></li>
+</ul>
+        </li>
+        <li class="menu-item"><a href="category.html">İş Dünyası</a></li>
+        <li class="menu-item"><a href="category.html">Etkinlikler</a></li>
+        <li class="menu-item"><a href="authors.html">Yazarlar</a></li>
+      </ul>
+    </nav>
+
+    <div class="da-actions">
+      <button class="da-iconbtn" type="button" data-open="da-search" aria-controls="da-search" aria-expanded="false" aria-label="Ara (kısayol: /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+      <button class="da-iconbtn da-theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Açık temaya geç"><svg class="da-ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="da-ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a class="da-btn da-btn--primary da-btn--sm da-btn--newsletter" href="index.html#bulten">Bülten<span class="da-btn__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+      <button class="da-iconbtn da-burger" type="button" data-open="da-mobile-menu" aria-controls="da-mobile-menu" aria-expanded="false" aria-label="Menüyü aç"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="da-overlay" id="da-search" role="dialog" aria-modal="true" aria-label="Sitede ara" aria-hidden="true" hidden>
+  <div class="da-overlay__bar">
+    <span class="da-eyebrow">Arama</span>
+    <button class="da-iconbtn" type="button" data-close aria-label="Aramayı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  </div>
+  <div class="da-overlay__body">
+    <form class="da-search-form" role="search" action="search.html" method="get">
+      <label class="da-sr" for="da-search-input">Aranacak kelime</label>
+      <input id="da-search-input" type="search" name="s" placeholder="Haber, yazar ya da konu ara" autocomplete="off" data-autofocus>
+      <button type="submit" aria-label="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+    </form>
+    <p class="da-eyebrow da-mt-40">Popüler aramalar</p>
+    <div class="da-chips da-mt-16">
+      <a class="da-chip" href="search.html?s=yapay%20zek%C3%A2">Yapay zekâ</a>
+      <a class="da-chip" href="search.html?s=Nvidia">Nvidia</a>
+      <a class="da-chip" href="search.html?s=Spotify">Spotify</a>
+      <a class="da-chip" href="search.html?s=GTA">GTA 6</a>
+      <a class="da-chip" href="search.html?s=Instagram">Instagram</a>
+      <a class="da-chip" href="search.html?s=SpaceX">SpaceX</a>
+    </div>
+  </div>
+</div>
+
+<div class="da-overlay" id="da-mobile-menu" role="dialog" aria-modal="true" aria-label="Menü" aria-hidden="true" hidden>
+  <div class="da-overlay__bar">
+    <a class="da-brand" href="index.html"><img class="da-brand__logo" src="assets/img/brand/digital-age-logo.png" width="36" height="36" alt="Digital Age" style="width:36px;height:36px"></a>
+    <button class="da-iconbtn" type="button" data-close aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  </div>
+  <nav class="da-mnav" aria-label="Mobil menü">
+    <ul class="menu">
+      <li class="menu-item menu-item-has-children">
+        <details>
+          <summary>Teknoloji <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+          <ul class="sub-menu">
+            <li class="menu-item"><a href="category.html">Tümü</a></li>
+            <li class="menu-item"><a href="category.html">Uygulama &amp; Yazılım</a></li>
+            <li class="menu-item"><a href="category.html">Cihazlar</a></li>
+            <li class="menu-item"><a href="category.html">AI</a></li>
+            <li class="menu-item"><a href="category.html">Bilim</a></li>
+            <li class="menu-item"><a href="category.html">Uzay</a></li>
+            <li class="menu-item"><a href="category.html">Sosyal Medya</a></li>
+            <li class="menu-item"><a href="category.html">Mobil</a></li>
+            <li class="menu-item"><a href="category.html">Tasarım</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="menu-item menu-item-has-children">
+        <details>
+          <summary>Kültür <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+          <ul class="sub-menu">
+            <li class="menu-item"><a href="category.html">Tümü</a></li>
+            <li class="menu-item"><a href="category.html">Film</a></li>
+            <li class="menu-item"><a href="category.html">Müzik</a></li>
+            <li class="menu-item"><a href="category.html">Oyun</a></li>
+            <li class="menu-item"><a href="category.html">TV</a></li>
+            <li class="menu-item"><a href="category.html">Spor</a></li>
+            <li class="menu-item menu-item-has-children da-mnav__nested"><details><summary>Etkinlikler <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary><ul class="sub-menu"><li class="menu-item"><a href="category.html">Brand Week Istanbul</a></li><li class="menu-item"><a href="category.html">Digital Age Tech Summit</a></li><li class="menu-item"><a href="category.html">Sardis Ödülleri</a></li></ul></details></li>
+          </ul>
+        </details>
+      </li>
+      <li class="menu-item"><a href="category.html">İş Dünyası</a></li>
+      <li class="menu-item"><a href="category.html">Etkinlikler</a></li>
+      <li class="menu-item"><a href="authors.html">Yazarlar</a></li>
+    </ul>
+    <div class="da-mnav__foot">
+      <a class="da-btn da-btn--primary da-btn--block" href="index.html#bulten" data-close>Bültene abone ol<span class="da-btn__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+      <button class="da-btn da-btn--block" type="button" data-theme-toggle aria-pressed="false">Tema: koyu / açık</button>
+      <ul class="da-social da-social--boxed" aria-label="Sosyal medya">
+  <li><a href="https://x.com/DigitalAge" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77zm-1.08 16.2h1.7L7.4 4.73H5.58z"/></svg></a></li>
+  <li><a href="https://www.linkedin.com/company/digital-age-turkiye" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg></a></li>
+  <li><a href="https://www.instagram.com/digitalagetr" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.youtube.com/@DigitalAgeTR" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.77-1.77C18.27 5 12 5 12 5s-6.27 0-7.83.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.77 1.77C5.73 19 12 19 12 19s6.27 0 7.83-.43a2.5 2.5 0 0 0 1.77-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></li>
+  <li><a href="https://www.facebook.com/digitalagetr" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.6c0-.8.2-1.35 1.38-1.35H17V2.15A21 21 0 0 0 14.6 2C12.25 2 10.6 3.45 10.6 6.1v2.4H8v3.4h2.6V22H14V11.9h2.75l.4-3.4z"/></svg></a></li>
+</ul>
+    </div>
+  </nav>
+</div>
+<!-- /PARÇA: header.html -->
+
+<main id="icerik" tabindex="-1">
+
+<div class="da-frame da-wrap da-searchhead">
+  <!-- PARÇA: breadcrumb.html → template-parts/breadcrumb.php (ya da yoast_breadcrumb()/rank_math_the_breadcrumbs() çıktısı bu sınıflarla sarılır) -->
+<nav class="da-breadcrumb" aria-label="Sayfa konumu">
+  <ol><li><a href="index.html">Anasayfa</a></li><li><span aria-current="page">Arama</span></li></ol>
+</nav>
+
+  <p class="da-eyebrow da-mt-24">Arama sonuçları</p>
+  <h1 class="da-shead__title" style="font-size:clamp(32px,4vw,56px);margin-top:12px">“<span data-search-q>yapay zekâ</span>”</h1>
+  <form class="da-search-form da-search-form--sm da-mt-24" role="search" action="search.html" method="get">
+    <label class="da-sr" for="s-page">Aranacak kelime</label>
+    <input id="s-page" type="search" name="s" value="yapay zekâ" data-search-q>
+    <button type="submit" aria-label="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+  </form>
+  <div class="da-filters">
+    <div class="da-field"><label class="da-label" for="f-cat">Kategori</label>
+      <select class="da-select" id="f-cat" name="cat"><option>Tümü</option><option>Teknoloji</option><option>AI</option><option>İş Dünyası</option><option>Kültür</option><option>Global</option></select></div>
+    <div class="da-field"><label class="da-label" for="f-date">Tarih</label>
+      <select class="da-select" id="f-date" name="tarih"><option>Tüm zamanlar</option><option>Son 24 saat</option><option>Son 7 gün</option><option>Son 30 gün</option><option>Son 1 yıl</option></select></div>
+    <div class="da-field"><label class="da-label" for="f-sort">Sırala</label>
+      <select class="da-select" id="f-sort" name="orderby"><option>En yeni</option><option>En alakalı</option></select></div>
+    <button class="da-btn" type="button">Uygula</button>
+  </div>
+</div>
+<section class="da-frame da-section da-section--tight" aria-labelledby="res-t">
+  <div class="da-wrap da-layout">
+    <div class="da-layout__main">
+      <div class="da-listbar"><h2 class="da-search-count" id="res-t"><strong data-search-total>23</strong> sonuç bulundu</h2><span class="da-search-count">En yeni önce</span></div>
+      <div class="da-postlist" data-search-results>
+        <!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154820-960.webp" srcset="assets/img/sample/p154820-480.webp 480w, assets/img/sample/p154820-960.webp 960w, assets/img/sample/p154820-1440.webp 1440w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Spotify sakladı, bir geliştirici “ses ikizini” aramaya başladı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Teknoloji</a><time datetime="2026-12-03T13:54:25+03:00">03.12.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Spotify sakladı, bir geliştirici “ses ikizini” aramaya başladı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Spotify’ın tanıştırmadığı ses ikizlerini bir geliştiricinin kurduğu site bir araya getirmeye çalışıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154814-960.webp" srcset="assets/img/sample/p154814-480.webp 480w, assets/img/sample/p154814-960.webp 960w, assets/img/sample/p154814-1440.webp 1440w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Jensen Huang, bazı çiplerin Çin’e ulaştığını kabul etti" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-12-03T13:19:41+03:00">03.12.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Jensen Huang, bazı çiplerin Çin’e ulaştığını kabul etti</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Nvidia CEO’su Jensen Huang, ABD Kongresi’ndeki kapalı oturumda bazı Nvidia çiplerinin Çin’e yönlendirildiğini kabul etti.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154807-960.webp" srcset="assets/img/sample/p154807-480.webp 480w, assets/img/sample/p154807-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="2026’da en çok ne dinlediniz? Wrapped cevapladı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Reklam &amp; Pazarlama</a><time datetime="2026-12-02T15:42:55+03:00">02.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">2026’da en çok ne dinlediniz? Wrapped cevapladı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Dünyanın en popüler müzik platformlarından Spotify, 2026 yılının dinleme özetini açıkladı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154803-960.webp" srcset="assets/img/sample/p154803-480.webp 480w, assets/img/sample/p154803-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Herkes milyoner olacak ama bir şartla" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-12-02T15:32:02+03:00">02.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Herkes milyoner olacak ama bir şartla</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Microsoft AI’ın CEO’su Mustafa Suleyman, yapay zekânın 10 yıl içinde hayatımızı kökten değiştireceğini öngörürken kontrol edilemeyen modellerin geliştirilmemesi gerektiğini söyledi.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154798-960.webp" srcset="assets/img/sample/p154798-480.webp 480w, assets/img/sample/p154798-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Davut’a yapılan şaka Netflix’e pahalıya patladı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Film</a><time datetime="2026-12-02T09:26:32+03:00">02.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Davut’a yapılan şaka Netflix’e pahalıya patladı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">İtalyan mahkemesi, Michelangelo’nun Davut heykelini küçük düşüren sahne nedeniyle Netflix ve iki yapım şirketine 420 bin euro tazminat ödeme cezası verdi.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154794-960.webp" srcset="assets/img/sample/p154794-480.webp 480w, assets/img/sample/p154794-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Meta gözlükleri Mercedes’in kabinine giriyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Teknoloji</a><time datetime="2026-12-02T09:25:51+03:00">02.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Meta gözlükleri Mercedes’in kabinine giriyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Meta’nın yapay zekâ gözlükleri 2027’den itibaren Mercedes sürücülerine yol tarifini ve aramaları kabindeki herkese duyurmadan iletecek.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154788-960.webp" srcset="assets/img/sample/p154788-480.webp 480w, assets/img/sample/p154788-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Trump yönetimi Nvidia’ya ortak olmayı tartışıyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Gündem</a><time datetime="2026-12-01T23:04:01+03:00">01.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Trump yönetimi Nvidia’ya ortak olmayı tartışıyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Intel’in en büyük hissedarı olan ABD hükümeti, şimdi de çip devi Nvidia’dan pay almayı gündemine aldı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154781-960.webp" srcset="assets/img/sample/p154781-480.webp 480w, assets/img/sample/p154781-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yılın kelimesi: Slopaganda" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-12-01T15:59:51+03:00">01.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Yılın kelimesi: Slopaganda</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Sosyal medyayı saran yapay zekâ üretimi propagandanın artık bir adı var: Oxford, 2026’nın kelimesini “slopaganda” olarak açıkladı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154775-960.webp" srcset="assets/img/sample/p154775-480.webp 480w, assets/img/sample/p154775-960.webp 960w, assets/img/sample/p154775-1440.webp 1440w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Beni en iyi yapay zekâ tanıyor, ama son söz annemin" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-12-01T14:01:39+03:00">01.12.2026</time><span>3 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Beni en iyi <mark class="da-hit">yapay zekâ</mark> tanıyor, ama son söz annemin</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Mastercard ve Veri Enstitüsü’nün araştırması, yapay zekânın gündelik hayatta bir yol arkadaşına dönüştüğünü ama güvenin hâlâ aileden ve insandan yana olduğunu gösteriyor.</p>
+    <p class="da-meta"><a href="authors.html">Digital Age</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154771-960.webp" srcset="assets/img/sample/p154771-480.webp 480w, assets/img/sample/p154771-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="218 yıllık sırrı 20 dakikada çözdü" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-12-01T12:04:16+03:00">01.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">218 yıllık sırrı 20 dakikada çözdü</a></h3>
+    <p class="da-card__excerpt da-clamp-2">OpenAI’ın yeni modeli, sahibi bilinmeyen 1808 tarihli bir eskiz defterinin ressamını tek bir dipnottan yola çıkarak buldu.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154768-960.webp" srcset="assets/img/sample/p154768-480.webp 480w, assets/img/sample/p154768-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Kimlik mi, sosyal medya mı?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-12-01T11:45:09+03:00">01.12.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Kimlik mi, sosyal medya mı?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">İngiltere’de yapılan bir ankette yetişkinlerin yarıdan fazlası, yaş doğrulaması için kimlik istenirse sosyal medyayı bırakabileceğini söyledi.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154765-960.webp" srcset="assets/img/sample/p154765-480.webp 480w, assets/img/sample/p154765-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Biyonik el artık hissediyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Bilim</a><time datetime="2026-12-01T11:27:45+03:00">01.12.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Biyonik el artık hissediyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Elini 16 yaşında kaybeden Avi Davidson, yıllar sonra ilk kez dokunduğunu hissediyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154760-960.webp" srcset="assets/img/sample/p154760-480.webp 480w, assets/img/sample/p154760-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="X’e ilk kez ebeveyn denetimi geldi" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Sosyal Medya</a><time datetime="2026-11-27T13:39:35+03:00">27.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">X’e ilk kez ebeveyn denetimi geldi</a></h3>
+    <p class="da-card__excerpt da-clamp-2">X’in 13–17 yaş arası gençler için sunduğu yeni denetim araçları, ebeveynin yanı sıra gencin de onayını gerektiriyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154756-960.webp" srcset="assets/img/sample/p154756-480.webp 480w, assets/img/sample/p154756-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Nvidia’nın cevapsız sorusu: Alice Huang casus mu?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-27T13:24:27+03:00">27.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Nvidia’nın cevapsız sorusu: Alice Huang casus mu?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Jensen Huang’ı istifaya götüren casusluk iddiası, ABD istihbaratının izlediği temaslara rağmen hâlâ kanıtlanmış değil.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154752-960.webp" srcset="assets/img/sample/p154752-480.webp 480w, assets/img/sample/p154752-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Nvidia, dört Güneydoğu Asya ülkesine sunucu sevkiyatını durdurdu" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-27T12:43:01+03:00">27.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Nvidia, dört Güneydoğu Asya ülkesine sunucu sevkiyatını durdurdu</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Çinli şirketlerin uzaktan çip erişimine kapı kapanınca Nvidia, Malezya, Singapur, Tayland ve Endonezya’ya sunucu gönderimini süresiz askıya aldı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154747-960.webp" srcset="assets/img/sample/p154747-480.webp 480w, assets/img/sample/p154747-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekâ ajanı mesaj kutunuza girerse ne olur?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-26T12:37:36+03:00">26.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark> ajanı mesaj kutunuza girerse ne olur?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Meta çalışanları, şirketin yapay zekâ ajanı Muse’un farklı hesaplardaki konuşmaları birbirine karıştırdığını ve özel verileri açığa çıkardığını bildirdi.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154742-960.webp" srcset="assets/img/sample/p154742-480.webp 480w, assets/img/sample/p154742-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="WhatsApp’ta mesajı şimdi yaz, sonra gönder" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Uygulama &amp; Yazılım</a><time datetime="2026-11-26T11:32:47+03:00">26.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">WhatsApp’ta mesajı şimdi yaz, sonra gönder</a></h3>
+    <p class="da-card__excerpt da-clamp-2">WhatsApp’a gelen zamanlama özelliğiyle mesajlar 10 dakika ile 14 gün sonrası arasında herhangi bir ana planlanabiliyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154738-960.webp" srcset="assets/img/sample/p154738-480.webp 480w, assets/img/sample/p154738-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Coca-Cola’nın yılbaşı reklamında yeniden gerçek insanlar var" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Reklam &amp; Pazarlama</a><time datetime="2026-11-26T11:15:15+03:00">26.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Coca-Cola’nın yılbaşı reklamında yeniden gerçek insanlar var</a></h3>
+    <p class="da-card__excerpt da-clamp-2">İki yıl üst üste yapay zekâyla ürettiği yılbaşı reklamları tepki çeken Coca-Cola, bu sezon kamerayı yeniden gerçek insanlara çevirdi.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154732-960.webp" srcset="assets/img/sample/p154732-480.webp 480w, assets/img/sample/p154732-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Riemann hipotezi 167 yıl sonra çözüldü mü?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Bilim</a><time datetime="2026-11-26T10:19:31+03:00">26.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Riemann hipotezi 167 yıl sonra çözüldü mü?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Levent Alpöge’nin Claude ile ulaştığı Riemann kanıtı bilgisayar testini geçti, matematikçiler hâlâ inceliyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154725-960.webp" srcset="assets/img/sample/p154725-480.webp 480w, assets/img/sample/p154725-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Microsoft’ta “Kırmızı Kod” alarmı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Teknoloji</a><time datetime="2026-11-25T15:21:43+03:00">25.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Microsoft’ta “Kırmızı Kod” alarmı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Bir günlük kesintinin ardından Microsoft, büyük arızalarla mücadeleyi şirketin en acil önceliği ilan etti.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154722-960.webp" srcset="assets/img/sample/p154722-480.webp 480w, assets/img/sample/p154722-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Dünya Kupası’nda Netflix sürprizi" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Spor</a><time datetime="2026-11-25T13:28:45+03:00">25.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Dünya Kupası’nda Netflix sürprizi</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Netflix, 2030 Dünya Kupası’nın ABD yayın hakları için verdiği en yüksek teklifle yarışta öne geçti.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154715-960.webp" srcset="assets/img/sample/p154715-480.webp 480w, assets/img/sample/p154715-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekâ ajanına kapı açan da var, kapatan da" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-25T12:43:36+03:00">25.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark> ajanına kapı açan da var, kapatan da</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Walmart, Kara Cuma alışverişini yapay zekâ ajanlarına açarken United Airlines aynı ajanların bilet almasını yasakladı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154708-960.webp" srcset="assets/img/sample/p154708-480.webp 480w, assets/img/sample/p154708-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekâ yarışı sinemaya taşındı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Film</a><time datetime="2026-11-24T15:06:26+03:00">24.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark> yarışı sinemaya taşındı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Andrew Garfield’ın Sam Altman’ı canlandırdığı, Luca Guadagnino imzalı yapay zekâ yarışı filmi “Artificial” vizyona girmeye hazırlanıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154701-960.webp" srcset="assets/img/sample/p154701-480.webp 480w, assets/img/sample/p154701-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Huawei’den 6,58 milimetrelik meydan okuma" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Cihazlar</a><time datetime="2026-11-24T13:48:59+03:00">24.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Huawei’den 6,58 milimetrelik meydan okuma</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Mate 90 Air, Huawei’nin şimdiye kadar ürettiği en ince Mate telefonu olarak raflara çıkıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154697-960.webp" srcset="assets/img/sample/p154697-480.webp 480w, assets/img/sample/p154697-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Canva’da yapay zekâyı kapatmak artık tek tık" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Uygulama &amp; Yazılım</a><time datetime="2026-11-24T13:22:21+03:00">24.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Canva’da <mark class="da-hit">yapay zekâ</mark>yı kapatmak artık tek tık</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Canva artık kullanıcılarına yapay zekâyı kullanıp kullanmama seçeneği veriyor. Tek bir ayarla üretken araçlar ekrandan kalkıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154693-960.webp" srcset="assets/img/sample/p154693-480.webp 480w, assets/img/sample/p154693-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Influencer’ı artık yapay zekâ bulacak" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Reklam &amp; Pazarlama</a><time datetime="2026-11-24T12:52:58+03:00">24.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Influencer’ı artık <mark class="da-hit">yapay zekâ</mark> bulacak</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Markaların içerik üreticisi bulma, ikna etme ve takip etme işi tek bir yapay zekâ ajanına devrediliyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154689-960.webp" srcset="assets/img/sample/p154689-480.webp 480w, assets/img/sample/p154689-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Microsoft’un arama reklamları Pinterest akışına geliyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-24T12:37:47+03:00">24.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Microsoft’un arama reklamları Pinterest akışına geliyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Pinterest, arama reklamı bütçelerinden pay almak için Microsoft’la iş birliği yaptı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154680-960.webp" srcset="assets/img/sample/p154680-480.webp 480w, assets/img/sample/p154680-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Anthropic halka arzda rekor kırdı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-23T17:57:13+03:00">23.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Anthropic halka arzda rekor kırdı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Claude’un geliştiricisi, borsaya tarihin en büyük halka arzıyla adım attı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154683-960.webp" srcset="assets/img/sample/p154683-480.webp 480w, assets/img/sample/p154683-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="NVIDIA’da 11 günlük ayrılık sona erdi" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-23T17:40:08+03:00">23.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">NVIDIA’da 11 günlük ayrılık sona erdi</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Önce “geri dönmeyecek” dendi, bir hafta sonra Jensen Huang yeniden NVIDIA’nın başında.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154676-960.webp" srcset="assets/img/sample/p154676-480.webp 480w, assets/img/sample/p154676-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="ChatGPT reklamlarının görünmeyen eşleştiricisi" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-23T17:02:35+03:00">23.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">ChatGPT reklamlarının görünmeyen eşleştiricisi</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Reklamlar, kullanıcının yazdığı soruya değil ajanın sohbet geçmişinden çıkardığı ihtiyaca göre eşleşiyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154672-960.webp" srcset="assets/img/sample/p154672-480.webp 480w, assets/img/sample/p154672-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Televizyon fazla büyük olabilir mi?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Gündem</a><time datetime="2026-11-23T12:20:09+03:00">23.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Televizyon fazla büyük olabilir mi?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">65 inçlik OLED’e geçen bir teknoloji yazarı, büyük ekrana alışmanın beklediğinden zor olduğunu anlattı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154668-960.webp" srcset="assets/img/sample/p154668-480.webp 480w, assets/img/sample/p154668-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Rekor kıran oyun, güvence arayan çalışanlar" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Oyun</a><time datetime="2026-11-23T11:56:02+03:00">23.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Rekor kıran oyun, güvence arayan çalışanlar</a></h3>
+    <p class="da-card__excerpt da-clamp-2">GTA VI ilk gününde milyarlarca dolar getirdi ama onu geliştiren ekip hâlâ işten çıkarılma endişesi taşıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154665-960.webp" srcset="assets/img/sample/p154665-480.webp 480w, assets/img/sample/p154665-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekânın en çok tartışılan grafiği güncellendi" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-23T11:05:21+03:00">23.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark>nın en çok tartışılan grafiği güncellendi</a></h3>
+    <p class="da-card__excerpt da-clamp-2">METR’in yeni raporuna göre yapay zekâ kodlamada hızla ilerliyor, yargı gerektiren işlerde ise hâlâ insanların gerisinde.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154661-960.webp" srcset="assets/img/sample/p154661-480.webp 480w, assets/img/sample/p154661-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Apple, Mac’in kontrolünü yapay zekâya veriyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-20T16:58:49+03:00">20.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Apple, Mac’in kontrolünü <mark class="da-hit">yapay zekâ</mark>ya veriyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Apple’ın kısa süre yayında kalan bir iş ilanı, şirketin bilgisayarda kullanıcı adına görev üstlenebilecek bir yapay zekâ ajanı üzerinde çalışıyor olabileceğine işaret ediyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154658-960.webp" srcset="assets/img/sample/p154658-480.webp 480w, assets/img/sample/p154658-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Ekran süresini değil, ekranda ne yapıldığını ölçmek" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Bilim</a><time datetime="2026-11-20T12:23:53+03:00">20.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Ekran süresini değil, ekranda ne yapıldığını ölçmek</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Stanford’dan eğitim uzmanı Hari Subramonyam, sınıftaki teknoloji tartışmasında ekran süresinin yanlış ölçüt olduğunu söylüyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154655-960.webp" srcset="assets/img/sample/p154655-480.webp 480w, assets/img/sample/p154655-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="ABD’de art arda gelen kesintilerin arkasında ne var?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-20T11:04:55+03:00">20.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">ABD’de art arda gelen kesintilerin arkasında ne var?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Apple Pay’den Microsoft’a, uçuşlardan NASA’ya kadar uzanan kesintiler, yapay zekânın rolünü tartışmaya açtı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154650-960.webp" srcset="assets/img/sample/p154650-480.webp 480w, assets/img/sample/p154650-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekâ koku alabilir mi?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-20T09:57:11+03:00">20.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark> koku alabilir mi?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Osmo, geliştirdiği modelin kokuları ortalama bir insan kadar iyi ayırt edebildiğini açıkladı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154644-960.webp" srcset="assets/img/sample/p154644-480.webp 480w, assets/img/sample/p154644-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Snapchat Lens’lerinin üretiminde yapay zekâ dönemi" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-19T15:33:04+03:00">19.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Snapchat Lens’lerinin üretiminde <mark class="da-hit">yapay zekâ</mark> dönemi</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Geliştiriciler, istedikleri efekti tarif ederek Lens’lerini yapay zekâ asistanlarıyla oluşturup yayımlayabilecek.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154641-960.webp" srcset="assets/img/sample/p154641-480.webp 480w, assets/img/sample/p154641-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Instagram Hikâyelerinde “silip yeniden paylaşma” derdi azalıyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Sosyal Medya</a><time datetime="2026-11-19T14:02:02+03:00">19.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Instagram Hikâyelerinde “silip yeniden paylaşma” derdi azalıyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Kullanıcılar, hikâyelerini paylaştıktan sonraki 15 dakika içinde düzenleyebilecek; görüntülenme, beğeni ve yanıtları da kaybolmayacak.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154603-960.webp" srcset="assets/img/sample/p154603-480.webp 480w, assets/img/sample/p154603-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="GTA 6 mesaisi: Çalışanlar izin peşinde, markalar paylaşım yarışında" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Teknoloji</a><time datetime="2026-11-18T19:44:08+03:00">18.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">GTA 6 mesaisi: Çalışanlar izin peşinde, markalar paylaşım yarışında</a></h3>
+    <p class="da-card__excerpt da-clamp-2">13 yıllık bekleyiş sona ererken milyonlarca çalışanın izin alacağı konuşuluyor; markalar da GTA 6 heyecanını sosyal medya paylaşımlarıyla büyütüyor.</p>
+    <p class="da-meta"><a href="authors.html">Digital Age</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><span class="da-media__ph" aria-hidden="true"></span></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Uzay</a><time datetime="2026-11-18T17:27:54+03:00">18.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Kozmik beşiklerden gelen sesler</a></h3>
+    <p class="da-card__excerpt da-clamp-2">NASA, genç yıldızların izini taşıyan teleskop verilerini dört farklı kozmik ses deneyimine dönüştürdü.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154580-960.webp" srcset="assets/img/sample/p154580-480.webp 480w, assets/img/sample/p154580-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Huang dönmek istedi, Nvidia kapıyı kapattı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-18T14:08:10+03:00">18.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Huang dönmek istedi, Nvidia kapıyı kapattı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Jensen Huang, geri dönüş için çalışanların ve yatırımcıların desteğini öne sürüyor; yönetim kurulu ise aynı görüşte değil.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154570-960.webp" srcset="assets/img/sample/p154570-480.webp 480w, assets/img/sample/p154570-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Dune’un kum solucanları da nemlendiriciye ihtiyaç duyar mı?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Reklam &amp; Pazarlama</a><time datetime="2026-11-18T13:31:39+03:00">18.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Dune’un kum solucanları da nemlendiriciye ihtiyaç duyar mı?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">CeraVe, ilk sinema iş birliğinde Dune evrenine girerek kum solucanlarının kuru cildini kampanyasının merkezine taşıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154564-960.webp" srcset="assets/img/sample/p154564-480.webp 480w, assets/img/sample/p154564-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Instagram mesajları ayrı uygulamaya taşınıyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Uygulama &amp; Yazılım</a><time datetime="2026-11-18T13:08:04+03:00">18.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Instagram mesajları ayrı uygulamaya taşınıyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Türkiye’de test edilmeye başlanan Direct, Instagram hesabı olmadan da mesajlaşmanın kapısını açıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154561-960.webp" srcset="assets/img/sample/p154561-480.webp 480w, assets/img/sample/p154561-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Microsoft kesintisi klor alarmını susturdu" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-17T16:06:15+03:00">17.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Microsoft kesintisi klor alarmını susturdu</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Microsoft kesintisi Almanya’daki bir otelin klor uyarısını engelledi; havuzda yaşanan olayda dört kişi hastaneye kaldırıldı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154558-960.webp" srcset="assets/img/sample/p154558-480.webp 480w, assets/img/sample/p154558-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Google Maps’te rota yetmez, plan da hazır" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-17T15:28:43+03:00">17.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Google Maps’te rota yetmez, plan da hazır</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Google Maps, gezi programınızı hazırlayıp yolculuk sırasında güncelliyor; randevu bulmak için işletmeleri sizin adınıza arayabiliyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154554-960.webp" srcset="assets/img/sample/p154554-480.webp 480w, assets/img/sample/p154554-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekâ çağında insan dokunuşu yeni lüks mü?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-17T14:23:19+03:00">17.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark> çağında insan dokunuşu yeni lüks mü?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Yapay zekâ üretimi içerikler çoğalırken lüks markalar, yılbaşı kampanyalarında el çizimini bir ayrıcalık olarak öne çıkarıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154548-960.webp" srcset="assets/img/sample/p154548-480.webp 480w, assets/img/sample/p154548-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="OpenAI’ın güvenliği bağımsız araştırmacıların merceğinde" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-17T13:01:06+03:00">17.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">OpenAI’ın güvenliği bağımsız araştırmacıların merceğinde</a></h3>
+    <p class="da-card__excerpt da-clamp-2">OpenAI, modellerinin güvenliğini şirket içinde incelemeleri için dört bağımsız kuruluşa kapılarını açıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154544-960.webp" srcset="assets/img/sample/p154544-480.webp 480w, assets/img/sample/p154544-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Gökyüzünde yıldızdan çok uydu olabilir" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-16T12:02:08+03:00">16.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Gökyüzünde yıldızdan çok uydu olabilir</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Columbia Üniversitesi öncülüğünde hazırlanan yeni bir rapor, yörüngedeki yapay zekâ veri merkezlerinin yıldızları gölgede bırakabileceği uyarısında bulunuyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154541-960.webp" srcset="assets/img/sample/p154541-480.webp 480w, assets/img/sample/p154541-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekâ cüzdanı eline aldı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-16T11:41:12+03:00">16.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark> cüzdanı eline aldı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">OpenAI’ın yeni cüzdanıyla yapay zekâ ajanları alışverişi baştan sona üstleniyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154534-960.webp" srcset="assets/img/sample/p154534-480.webp 480w, assets/img/sample/p154534-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="GTA 6 çıkıyor, Logitech çalışanları izinde" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-16T11:28:35+03:00">16.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">GTA 6 çıkıyor, Logitech çalışanları izinde</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Logitech, yaklaşık yedi bin çalışanına istediği oyunu oynayabileceği bir günlük izin verdi.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154528-960.webp" srcset="assets/img/sample/p154528-480.webp 480w, assets/img/sample/p154528-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="SpaceX imkânsız sanılanı başardı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Uzay</a><time datetime="2026-11-15T18:04:59+03:00">15.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">SpaceX imkânsız sanılanı başardı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Starship, 15. test uçuşunda ilk kez fırlatma kulesine geri dönüp yakalandı.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154525-960.webp" srcset="assets/img/sample/p154525-480.webp 480w, assets/img/sample/p154525-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="NASA’dan çağrı: Voyager 1’e ışıkla selam" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Bilim</a><time datetime="2026-11-15T17:55:43+03:00">15.11.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">NASA’dan çağrı: Voyager 1’e ışıkla selam</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Dünya’dan 26 milyar kilometre uzaklaşarak bir ışık günü mesafeye ulaşmaya hazırlanan Voyager 1 için NASA, herkesi 17 Kasım Salı akşamı telefon ve el fenerleriyle gökyüzüne Mors alfabesiyle “V-G-R” sinyali göndermeye çağırıyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154519-960.webp" srcset="assets/img/sample/p154519-480.webp 480w, assets/img/sample/p154519-960.webp 960w, assets/img/sample/p154519-1440.webp 1440w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Jensen Huang, Nvidia’dan istifa etti" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Global</a><time datetime="2026-11-13T18:33:50+03:00">13.11.2026</time><span>4 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Jensen Huang, Nvidia’dan istifa etti</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Nvidia’nın kurucu ortağı Jensen Huang, ulusal güvenlik endişeleriyle büyüyen ilişki skandalının ardından CEO’luk görevinden istifa etti.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154516-960.webp" srcset="assets/img/sample/p154516-480.webp 480w, assets/img/sample/p154516-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Dior’un yılbaşı filmi el emeği mi, yapay zekâ mı?" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Gündem</a><time datetime="2026-11-13T16:28:01+03:00">13.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Dior’un yılbaşı filmi el emeği mi, <mark class="da-hit">yapay zekâ</mark> mı?</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Dior’un yılbaşı filmi, altı parmaklı karakterler yüzünden yapay zekâ tartışmasının ortasında.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154512-960.webp" srcset="assets/img/sample/p154512-480.webp 480w, assets/img/sample/p154512-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="1960’ta hesaplanan kıyamet günü bugün" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Bilim</a><time datetime="2026-11-13T16:12:22+03:00">13.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">1960’ta hesaplanan kıyamet günü bugün</a></h3>
+    <p class="da-card__excerpt da-clamp-2">1960’ta yapılan bir hesaba göre insanlığın sonu 13 Kasım 2026 Cuma günü gelecekti.</p>
+    <p class="da-meta"><a href="authors.html">Digital Age</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154508-960.webp" srcset="assets/img/sample/p154508-480.webp 480w, assets/img/sample/p154508-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="X’te klip dönemi" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Uygulama &amp; Yazılım</a><time datetime="2026-11-11T13:08:25+03:00">11.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">X’te klip dönemi</a></h3>
+    <p class="da-card__excerpt da-clamp-2">X, kullanıcıların videolardan klip oluşturup paylaşabileceği yeni bir özelliği kullanıma sundu.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154504-960.webp" srcset="assets/img/sample/p154504-480.webp 480w, assets/img/sample/p154504-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Yapay zekâ şirketlerinin sözüne güvenmeyen eyalet" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-11T12:24:06+03:00">11.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html"><mark class="da-hit">Yapay zekâ</mark> şirketlerinin sözüne güvenmeyen eyalet</a></h3>
+    <p class="da-card__excerpt da-clamp-2">New York, yapay zekâ şirketlerinin güvenlik iddialarını bağımsız bilim insanlarına test ettirecek ABD’deki ilk eyalet oldu.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p154498-960.webp" srcset="assets/img/sample/p154498-480.webp 480w, assets/img/sample/p154498-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Starship’in iki parçası da kuleye dönüyor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Bilim</a><time datetime="2026-11-11T12:07:00+03:00">11.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Starship’in iki parçası da kuleye dönüyor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">SpaceX, 13 Kasım’da Starship’in iki aşamasını da fırlatma kulesinde yakalamayı ilk kez deneyecek.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p154495-960.webp" srcset="assets/img/sample/p154495-480.webp 480w, assets/img/sample/p154495-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Instagram’da yaş yalanı artık zor" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-10T17:09:59+03:00">10.11.2026</time><span>1 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Instagram’da yaş yalanı artık zor</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Meta, Instagram’da yetişkin gibi kayıt olan 13–17 yaş arasındaki kullanıcıları yapay zekâyla belirliyor ve bu hesapları otomatik olarak kısıtlamalı genç hesaplara çeviriyor.</p>
+    <p class="da-meta"><a href="author.html">Berna Gün</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p153711-960.webp" srcset="assets/img/sample/p153711-480.webp 480w, assets/img/sample/p153711-960.webp 960w, assets/img/sample/p153711-1440.webp 1440w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Digital Age Tech Summit 2026’nın teması belli oldu" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Digital Age Tech Summit</a><time datetime="2026-01-26T17:12:42+03:00">26.01.2026</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Digital Age Tech Summit 2026’nın teması belli oldu</a></h3>
+    <p class="da-card__excerpt da-clamp-2">19. Digital Age Tech Summit’in teması “Powered by Human” olarak belirlendi.</p>
+    <p class="da-meta"><a href="authors.html">Seren Altay</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p152593-960.webp" srcset="assets/img/sample/p152593-480.webp 480w, assets/img/sample/p152593-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Digital Age Tech Summit’in gündeminde gelecek vardı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Digital Age Tech Summit</a><time datetime="2024-05-16T20:00:09+03:00">16.05.2024</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Digital Age Tech Summit’in gündeminde gelecek vardı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Bu yıl 17’ncisi düzenlenen Digital Age Tech Summit sona erdi. Etkinliğin gündeminde bu yıl, geleceğe atılan adımlar ve yarının zekâsının bu adımlara etkisi de vardı.</p>
+    <p class="da-meta"><a href="authors.html">Digital Age</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p152578-960.webp" srcset="assets/img/sample/p152578-480.webp 480w, assets/img/sample/p152578-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Digital Age Tech Summit, Yarının Zekâsı temasıyla başladı!" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Digital Age Tech Summit</a><time datetime="2024-05-16T16:23:28+03:00">16.05.2024</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Digital Age Tech Summit, Yarının Zekâsı temasıyla başladı!</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Digital Age Tech Summit, 17’nci yılında yapay zekâya dair sorularımıza yanıt arıyor; insan zekâsı ile yapay zekânın bir araya gelişinden doğacak potansiyele ışık tutuyor.</p>
+    <p class="da-meta"><a href="authors.html">Digital Age</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p152548-960.webp" srcset="assets/img/sample/p152548-480.webp 480w, assets/img/sample/p152548-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Creative AI Challenge kazananları belli oldu" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Digital Age Tech Summit</a><time datetime="2024-05-14T16:13:26+03:00">14.05.2024</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Creative AI Challenge kazananları belli oldu</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Digital Age Tech Summit 2024 kapsamında düzenlenen Creative AI Challenge yarışmasının kazananları açıklandı.</p>
+    <p class="da-meta"><a href="authors.html">Digital Age</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item hidden>
+  <div class="da-media"><img src="assets/img/sample/p152386-960.webp" srcset="assets/img/sample/p152386-480.webp 480w, assets/img/sample/p152386-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Digital Age Tech Summit 2024’ün programı açıklandı" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Digital Age Tech Summit</a><time datetime="2024-04-29T10:52:16+03:00">29.04.2024</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Digital Age Tech Summit 2024’ün programı açıklandı</a></h3>
+    <p class="da-card__excerpt da-clamp-2">16 Mayıs’ta Divan Kuruçeşme’de gerçekleştirilecek dijitalin zirvesinde yer alacak isimler ve program detayları belli oldu.</p>
+    <p class="da-meta"><a href="authors.html">Digital Age</a></p>
+  </div>
+</article>
+
+<!-- PARÇA: card-row.html → template-parts/card-row.php · yatay kart (liste, arşiv, arama) -->
+<article class="da-card da-card--row" data-search-item>
+  <div class="da-media"><img src="assets/img/sample/p152091-960.webp" srcset="assets/img/sample/p152091-480.webp 480w, assets/img/sample/p152091-960.webp 960w" sizes="(min-width: 768px) 280px, 120px" width="960" height="540" alt="Digital Age Tech Summit’ten “Yapay Zekâ Atölyesi”" loading="lazy" decoding="async"></div>
+  <div class="da-card__body">
+    <p class="da-meta"><a class="da-tag" href="category.html">Digital Age Tech Summit</a><time datetime="2024-03-27T13:47:31+03:00">27.03.2024</time><span>2 dk</span></p>
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Digital Age Tech Summit’ten “<mark class="da-hit">Yapay Zekâ</mark> Atölyesi”</a></h3>
+    <p class="da-card__excerpt da-clamp-2">Yapay Zekâ Atölyesi, Digital Age Tech Summit ve Acunmedya Akademi işbirliğiyle 16 Mayıs’ta Divan Kuruçeşme’de.</p>
+    <p class="da-meta"><a href="authors.html">Nihan Kolçak</a></p>
+  </div>
+</article>
+
+      </div>
+
+      <div class="da-empty" data-search-empty hidden>
+        <span class="da-empty__mark" aria-hidden="true">0</span>
+        <h2>“<span data-search-q>yapay zekâ</span>” için sonuç bulamadık</h2>
+        <p>Yazımı kontrol edin, daha genel bir kelime deneyin ya da aşağıdaki popüler konulara göz atın.</p>
+        <div class="da-chips"><a class="da-chip" href="search.html?s=Nvidia">Nvidia</a><a class="da-chip" href="search.html?s=Spotify">Spotify</a><a class="da-chip" href="search.html?s=SpaceX">SpaceX</a></div>
+        <a class="da-btn da-mt-8" href="index.html">Anasayfaya dön<span class="da-btn__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+      </div>
+      <!-- PARÇA: pagination.html → the_posts_pagination(['mid_size'=>2,'prev_text'=>…,'next_text'=>…]) çıktısıyla birebir -->
+<nav class="navigation pagination" aria-label="Sayfalama" data-search-pagination>
+  <h2 class="screen-reader-text">Yazılarda gezinme</h2>
+  <div class="nav-links"><span aria-current="page" class="page-numbers current">1</span><a class="page-numbers" href="#">2</a><a class="page-numbers" href="#">3</a><span class="page-numbers dots">…</span><a class="page-numbers" href="#">3</a><a class="next page-numbers" href="#">Sonraki <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+</nav>
+
+    </div>
+    <aside class="da-layout__side" aria-label="Kenar çubuğu">
+      <div class="da-sticky da-sidebar">
+        <!-- PARÇA: widget-most-read.html → template-parts/widget-most-read.php · .widget (sidebar-home / sidebar-single) — Haftanın öne çıkanları: son 7 günün en çok okunanları (popüler yazı eklentisi ya da post_views meta) -->
+<section class="widget da-widget-most-read" aria-labelledby="w-search-most-t">
+  <h2 class="da-widget-title" id="w-search-most-t"><span>Haftanın öne çıkan haberleri</span></h2>
+  <ol class="da-tabpanel">
+    <!-- PARÇA: card-rank.html → template-parts/card-rank.php · numaralı (Çok Okunanlar) -->
+<li class="da-card da-card--rank">
+  <span class="da-rank" aria-hidden="true">01</span>
+  <div class="da-card__body">
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Riemann hipotezi 167 yıl sonra çözüldü mü?</a></h3>
+    <p class="da-meta"><a class="da-tag" href="category.html">Bilim</a><time datetime="2026-11-26T10:19:31+03:00">26.11.2026</time></p>
+  </div>
+</li>
+
+<!-- PARÇA: card-rank.html → template-parts/card-rank.php · numaralı (Çok Okunanlar) -->
+<li class="da-card da-card--rank">
+  <span class="da-rank" aria-hidden="true">02</span>
+  <div class="da-card__body">
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Rekor kıran oyun, güvence arayan çalışanlar</a></h3>
+    <p class="da-meta"><a class="da-tag" href="category.html">Oyun</a><time datetime="2026-11-23T11:56:02+03:00">23.11.2026</time></p>
+  </div>
+</li>
+
+<!-- PARÇA: card-rank.html → template-parts/card-rank.php · numaralı (Çok Okunanlar) -->
+<li class="da-card da-card--rank">
+  <span class="da-rank" aria-hidden="true">03</span>
+  <div class="da-card__body">
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Yapay zekâ cüzdanı eline aldı</a></h3>
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-16T11:41:12+03:00">16.11.2026</time></p>
+  </div>
+</li>
+
+<!-- PARÇA: card-rank.html → template-parts/card-rank.php · numaralı (Çok Okunanlar) -->
+<li class="da-card da-card--rank">
+  <span class="da-rank" aria-hidden="true">04</span>
+  <div class="da-card__body">
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">SpaceX imkânsız sanılanı başardı</a></h3>
+    <p class="da-meta"><a class="da-tag" href="category.html">Uzay</a><time datetime="2026-11-15T18:04:59+03:00">15.11.2026</time></p>
+  </div>
+</li>
+
+<!-- PARÇA: card-rank.html → template-parts/card-rank.php · numaralı (Çok Okunanlar) -->
+<li class="da-card da-card--rank">
+  <span class="da-rank" aria-hidden="true">05</span>
+  <div class="da-card__body">
+    <h3 class="da-card__title"><a class="da-card__link" href="single.html">Yapay zekâ koku alabilir mi?</a></h3>
+    <p class="da-meta"><a class="da-tag" href="category.html">AI</a><time datetime="2026-11-20T09:57:11+03:00">20.11.2026</time></p>
+  </div>
+</li>
+
+  </ol>
+</section>
+
+        <section class="widget da-ad" data-ad="archive_side"><!-- PARÇA: ad-slot.html → template-parts/ad-slot.php · get_template_part('template-parts/ad','slot',['id'=>…,'size'=>…]) — sonradan Google Ad Manager etiketi -->
+<div class="ad-slot ad-slot--300x250" data-slot="da_search_side_300x250" role="complementary" aria-label="Reklam"><span class="ad-slot__size">300 × 250</span></div>
+</section>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+<!-- PARÇA: footer.html → footer.php  (get_footer()) -->
+<footer class="da-footer" id="colophon">
+  <div class="da-frame">
+    <div class="da-footer__top">
+
+      <div class="da-footer__groups">
+        <section class="is-wide" aria-labelledby="f-dijital">
+          <h2 id="f-dijital">Dijital yayınlar</h2>
+          <ul class="da-brands">
+            <li><a href="https://mediacat.com/" target="_blank" rel="noopener"><img src="assets/img/brands/mediacat-com.png" width="320" height="96" alt="MediaCat" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacatmagazine.co.uk/" target="_blank" rel="noopener"><img src="assets/img/brands/mediacat-uk.png" width="144" height="96" alt="MediaCat UK" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://digitalage.com.tr/" aria-current="page"><img src="assets/img/brands/digital-age.png" width="499" height="96" alt="Digital Age" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacat.com/etiket/the-cat-report/" target="_blank" rel="noopener"><img src="assets/img/brands/the-cat-report.png" width="56" height="42" alt="The Cat Report" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacat.com/etiket/somera-trend-analizi/" target="_blank" rel="noopener"><img src="assets/img/brands/sosyal-medya-trend-analizi.png" width="153" height="96" alt="Sosyal Medya Trend Analizi" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacat.com/etiket/mediacat-trend-raporu/" target="_blank" rel="noopener"><img src="assets/img/brands/mediacat-trend-raporu.png" width="313" height="96" alt="MediaCat Trend Raporu" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacat.com/etiket/mediacat-tavsiye-endeksi/" target="_blank" rel="noopener"><img src="assets/img/brands/mediacat-tavsiye-endeksi.png" width="164" height="96" alt="MediaCat Tavsiye Endeksi" loading="lazy" decoding="async"></a></li>
+          </ul>
+        </section>
+        <section class="is-wide" aria-labelledby="f-odul">
+          <h2 id="f-odul">Ödül programları</h2>
+          <ul class="da-brands">
+            <li><a href="https://felisodulleri.com/" target="_blank" rel="noopener"><img src="assets/img/brands/felis.png" width="38" height="54" alt="Felis" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://curious.felisodulleri.com/" target="_blank" rel="noopener"><img src="assets/img/brands/curious-felis.png" width="82" height="96" alt="Curious Felis" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://felisazerbaijan.com/" target="_blank" rel="noopener"><img src="assets/img/brands/felis-azerbaycan.png" width="58" height="96" alt="Felis Azerbaycan" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://polarisawards.com/" target="_blank" rel="noopener"><img src="assets/img/brands/polaris-awards.png" width="200" height="96" alt="Polaris Awards" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://cmosociety.net/cmo-awards-2024/" target="_blank" rel="noopener"><img src="assets/img/brands/cmo-awards.png" width="232" height="96" alt="CMO Awards" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://farkyaratankadinlar.com.tr/" target="_blank" rel="noopener"><img src="assets/img/brands/fark-yaratan-kadinlar.png" width="46" height="55" alt="Fark Yaratan Kadınlar" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://brandweekistanbul.com/event/lovemarks-odulleri/" target="_blank" rel="noopener"><img src="assets/img/brands/lovemarks.png" width="52" height="37" alt="Lovemarks" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://sardisawards.com/" target="_blank" rel="noopener"><img src="assets/img/brands/sardis.png" width="58" height="26" alt="Sardis Ödülleri" loading="lazy" decoding="async"></a></li>
+          </ul>
+        </section>
+        <section class="is-wide" aria-labelledby="f-etkinlik">
+          <h2 id="f-etkinlik">Etkinlikler</h2>
+          <ul class="da-brands">
+            <li><a href="https://brandweekistanbul.com/" target="_blank" rel="noopener"><img src="assets/img/brands/brand-week-istanbul.png" width="57" height="58" alt="Brand Week Istanbul" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://digitalagesummit.com/" target="_blank" rel="noopener"><img src="assets/img/brands/digital-age-summit.png" width="60" height="24" alt="Digital Age Tech Summit" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://cmosociety.net/cmosempozyum/" target="_blank" rel="noopener"><img src="assets/img/brands/cmo-sempozyum.png" width="52" height="52" alt="CMO Sempozyum" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://polarissummit.com/" target="_blank" rel="noopener"><img src="assets/img/brands/polaris-summit.png" width="235" height="96" alt="Polaris Summit" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://festz.ist/" target="_blank" rel="noopener"><img src="assets/img/brands/festz.png" width="35" height="52" alt="Festz" loading="lazy" decoding="async"></a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-basili">
+          <h2 id="f-basili">Basılı yayınlar</h2>
+          <ul class="da-brands">
+            <li><a href="https://premium.mediacat.com/login" target="_blank" rel="noopener"><img src="assets/img/brands/mediacat-dergisi.png" width="58" height="12" alt="MediaCat Dergisi" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacat.com/kategori/kitap/" target="_blank" rel="noopener"><img src="assets/img/brands/mediacat-kitaplari.png" width="52" height="14" alt="MediaCat Kitapları" loading="lazy" decoding="async"></a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-egitim">
+          <h2 id="f-egitim">Eğitim ve kariyer</h2>
+          <ul class="da-brands">
+            <li><a href="https://expe.ro/" target="_blank" rel="noopener"><img src="assets/img/brands/expero.png" width="114" height="96" alt="Expero" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://brandacademy.com.tr/" target="_blank" rel="noopener"><img src="assets/img/brands/brand-academy.png" width="96" height="96" alt="Brand Academy" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacat.com/shemakes/" target="_blank" rel="noopener"><img src="assets/img/brands/she-makes.png" width="501" height="96" alt="She Makes" loading="lazy" decoding="async"></a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-topluluk">
+          <h2 id="f-topluluk">Topluluklarımız</h2>
+          <ul class="da-brands">
+            <li><a href="https://cmosociety.net/" target="_blank" rel="noopener"><img src="assets/img/brands/cmo-society.png" width="58" height="33" alt="CMO Society" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://mediacat.com/creative-society/" target="_blank" rel="noopener"><img src="assets/img/brands/creative-society.png" width="96" height="96" alt="Creative Society" loading="lazy" decoding="async"></a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-temsil">
+          <h2 id="f-temsil">Temsilcilikler</h2>
+          <ul class="da-brands">
+            <li><a href="https://www.canneslions.com/" target="_blank" rel="noopener"><img src="assets/img/brands/cannes-lions.png" width="60" height="30" alt="Cannes Lions" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://www.eurobest.com/" target="_blank" rel="noopener"><img src="assets/img/brands/eurobest.png" width="60" height="21" alt="Eurobest" loading="lazy" decoding="async"></a></li>
+            <li><a href="https://younglions.mediacat.com/" target="_blank" rel="noopener"><img src="assets/img/brands/young-lions.png" width="167" height="96" alt="Young Lions" loading="lazy" decoding="async"></a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="da-wrap da-footer__bottom">
+
+      <nav class="da-footer__legal" aria-label="Kurumsal">
+        <ul class="menu">
+          <li class="menu-item"><a href="page.html">Hakkımızda</a></li>
+          <li class="menu-item"><a href="page.html">İletişim</a></li>
+          <li class="menu-item"><a href="page.html">Künye</a></li>
+          <li class="menu-item"><a href="page.html">Yayın İlkeleri</a></li>
+          <li class="menu-item"><a href="page.html">Veri Politikası</a></li>
+          <li class="menu-item"><a href="page.html">Çerez Politikası</a></li>
+        </ul>
+      </nav>
+      <p class="da-footer__copy">© 2026 Kapital Media · Tüm hakları saklıdır</p>
+    </div>
+
+    <div class="da-footer__social">
+      <ul class="da-social da-social--boxed" aria-label="Sosyal medya">
+  <li><a href="https://x.com/DigitalAge" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77zm-1.08 16.2h1.7L7.4 4.73H5.58z"/></svg></a></li>
+  <li><a href="https://www.linkedin.com/company/digital-age-turkiye" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg></a></li>
+  <li><a href="https://www.instagram.com/digitalagetr" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.youtube.com/@DigitalAgeTR" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.77-1.77C18.27 5 12 5 12 5s-6.27 0-7.83.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.77 1.77C5.73 19 12 19 12 19s6.27 0 7.83-.43a2.5 2.5 0 0 0 1.77-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></li>
+  <li><a href="https://www.facebook.com/digitalagetr" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.6c0-.8.2-1.35 1.38-1.35H17V2.15A21 21 0 0 0 14.6 2C12.25 2 10.6 3.45 10.6 6.1v2.4H8v3.4h2.6V22H14V11.9h2.75l.4-3.4z"/></svg></a></li>
+</ul>
+    </div>
+  </div>
+</footer>
+
+<div class="da-ad-sticky da-ad" data-ad="mobile_sticky" role="complementary" aria-label="Reklam">
+  <div class="ad-slot ad-slot--320x50" data-slot="da_mobile_sticky_320x50"><span class="ad-slot__size">320 × 50</span></div>
+  <button class="da-ad-sticky__close" type="button" aria-label="Reklamı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+</div>
+
+<!-- /PARÇA: footer.html -->
+</body>
+</html>

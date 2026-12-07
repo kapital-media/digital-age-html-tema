@@ -1,0 +1,8 @@
+<!-- PARÇA: widget-latest.html → template-parts/widget-latest.php · .widget (sidebar-single) — WP_Query(['posts_per_page'=>5,'post__not_in'=>[get_the_ID()],'ignore_sticky_posts'=>true]) -->
+<section class="widget da-widget-latest" aria-labelledby="{{wid}}-t">
+  <h2 class="da-widget-title" id="{{wid}}-t"><span>Son eklenenler</span></h2>
+  <ul class="da-latestlist">
+    {{list}}
+  </ul>
+  <a class="da-link-arrow da-mt-16" href="{{base}}category.html">Tüm haberler {{icon_arrow}}</a>
+</section>

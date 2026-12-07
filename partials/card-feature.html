@@ -1,0 +1,10 @@
+<!-- PARÇA: card-feature.html → template-parts/card-feature.php · yatay büyük (kategori bloğu A) -->
+<article class="da-card da-card--feature{{#if rev}} da-card--feature-rev{{/if rev}} da-reveal">
+  <div class="da-media">{{img}}</div><!-- the_post_thumbnail('da-16x9-md') -->
+  <div class="da-card__body">
+    <a class="da-tag" href="{{cat_url}}">{{cat}}</a>
+    <{{h}} class="da-card__title"><a class="da-card__link" href="{{url}}">{{title}}</a></{{h}}>
+    <p class="da-card__excerpt da-clamp-3">{{excerpt}}</p>
+    <p class="da-meta"><a href="{{author_url}}">{{author}}</a><time datetime="{{date_iso}}">{{date}}</time><span>{{read}} dk</span></p>
+  </div>
+</article>

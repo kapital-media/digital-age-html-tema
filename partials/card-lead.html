@@ -1,0 +1,16 @@
+<!-- PARÇA: card-lead.html → template-parts/card-lead.php  get_template_part('template-parts/card','lead') · manşet ana haber -->
+<article class="da-card da-card--lead da-reveal">
+  <div class="da-media">{{img}}</div><!-- the_post_thumbnail('da-16x9', ['fetchpriority'=>'high','loading'=>'eager']) -->
+  <div class="da-card__body">
+    <a class="da-tag" href="{{cat_url}}">{{cat}}</a><!-- da_primary_category() → get_category_link() -->
+    <{{h}} class="da-card__title"><a class="da-card__link" href="{{url}}">{{title}}</a></{{h}}><!-- the_permalink() · the_title() -->
+    <p class="da-card__excerpt da-clamp-2">{{excerpt}}</p><!-- the_excerpt() -->
+    <div class="da-byline">
+      {{avatar}}<!-- get_avatar(get_the_author_meta('ID'), 40) -->
+      <div>
+        <p class="da-byline__name"><a href="{{author_url}}">{{author}}</a></p><!-- the_author_posts_link() -->
+        <p class="da-meta"><time datetime="{{date_iso}}">{{date}} · {{time}}</time></p><!-- get_the_date('c') -->
+      </div>
+    </div>
+  </div>
+</article>

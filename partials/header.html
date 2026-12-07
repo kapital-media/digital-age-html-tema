@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!-- PARÇA: header.html → header.php  (get_header()) -->
+<html lang="tr" data-theme="dark" data-ads="{{ads_default}}"><!-- language_attributes() · data-ads: get_theme_mod('da_ads_enabled') -->
+<head>
+<meta charset="utf-8"><!-- bloginfo('charset') -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{doc_title}}</title><!-- wp_title() / title-tag theme support -->
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2f2" media="(prefers-color-scheme: light)">
+<!-- Tema titremesini önleyen satır içi betik: wp_head içinde wp_print_inline_script_tag() ile basılır -->
+<script>(function(){var h=document.documentElement;try{var t=localStorage.getItem('da-theme');if(!t){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}h.setAttribute('data-theme',t)}catch(e){}
+/* Reklam anlık aç/kapa: ?reklam=ac | kapat | sifirla — seçim bu tarayıcıda saklanır */
+try{var r=new URLSearchParams(location.search).get('reklam');if(r==='ac'||r==='kapat')localStorage.setItem('da-ads',r==='ac'?'on':'off');if(r==='sifirla')localStorage.removeItem('da-ads');var a=localStorage.getItem('da-ads');if(a)h.setAttribute('data-ads',a)}catch(e){}})();</script>
+<!-- Yalnızca Geist Sans + Mono preload edilir; Pixel/Serif kullanıldıkları sayfada tembel yüklenir -->
+<link rel="preload" href="{{base}}assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{base}}assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+{{extra_head}}
+<link rel="stylesheet" href="{{base}}assets/css/main.css?v={{css_ver}}"><!-- wp_enqueue_style('da-main', …, filemtime()) — sürüm, tarayıcı önbelleğini kırar -->
+<link rel="icon" href="{{base}}assets/img/brand/digital-age-logo.png">
+<script src="{{base}}assets/js/main.js?v={{js_ver}}" defer></script><!-- wp_enqueue_script('da-main', …, ['strategy'=>'defer']) -->
+<!-- wp_head() -->
+</head>
+<body class="{{body_class}}"><!-- body_class() -->
+<!-- wp_body_open() -->
+<a class="da-skip" href="#icerik">İçeriğe geç</a>
+{{#if progress}}<div class="da-progress" data-target="{{progress}}" role="progressbar" aria-label="Okuma ilerlemesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>{{/if progress}}
+
+<!-- Üst şerit: tarih · sosyal -->
+<div class="da-topbar">
+  <div class="da-frame da-wrap da-topbar__in">
+    <time class="da-topbar__date" datetime="2026-12-03">{{today}}</time><!-- date_i18n('l · d F Y') -->
+    {{social}}
+  </div>
+</div>
+
+<header class="da-header" id="masthead">
+  <div class="da-frame da-wrap da-header__in">
+    <a class="da-brand" href="{{base}}index.html" rel="home" aria-label="Digital Age — Anasayfa"><!-- home_url('/') -->
+      <img class="da-brand__logo" src="{{base}}assets/img/brand/digital-age-logo.png" width="88" height="88" alt="Digital Age"><!-- the_custom_logo() -->
+      <span class="da-brand__slogan" aria-hidden="true">Dijital çağın<br>yayını</span><!-- bloginfo('description') -->
+    </a>
+
+    <!-- wp_nav_menu(['theme_location'=>'primary','container'=>'nav','walker'=>new DA_Mega_Walker]) -->
+    <nav class="da-nav" aria-label="Ana menü">
+      <ul class="menu" id="menu-primary">
+        <li class="menu-item menu-item-has-children{{nav_tech}}">
+          <a href="{{base}}category.html"{{nav_tech_aria}}>Teknoloji</a>
+          <button class="da-subtoggle" type="button" aria-expanded="false" aria-controls="mega-teknoloji" aria-label="Teknoloji alt menüsü">{{icon_chev}}</button>
+          <div class="da-mega" id="mega-teknoloji">
+            <div class="da-mega__in">
+              <div class="da-mega__cats">
+                <p class="da-eyebrow">Alt kategoriler</p>
+                <ul class="sub-menu">
+                  {{mega_cats}}
+                </ul>
+              </div>
+              <div class="da-mega__posts">
+                <p class="da-eyebrow">Teknoloji'de son haberler</p>
+                <div class="da-hl da-hl--3">
+                  {{mega_posts}}
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <!-- Klasik açılır menü örneği (mega değil): 2. seviye alt menü, Etkinlikler'de yana açılan 3. seviye -->
+        <li class="menu-item menu-item-has-children da-has-dropdown{{nav_culture}}">
+          <a href="{{base}}category.html">Kültür</a>
+          <button class="da-subtoggle" type="button" aria-expanded="false" aria-controls="sub-kultur" aria-label="Kültür alt menüsü">{{icon_chev}}</button>
+          {{culture_dropdown}}
+        </li>
+        <li class="menu-item{{nav_biz}}"><a href="{{base}}category.html">İş Dünyası</a></li>
+        <li class="menu-item"><a href="{{base}}category.html">Etkinlikler</a></li>
+        <li class="menu-item{{nav_authors}}"><a href="{{base}}authors.html"{{nav_authors_aria}}>Yazarlar</a></li>
+      </ul>
+    </nav>
+
+    <div class="da-actions">
+      <button class="da-iconbtn" type="button" data-open="da-search" aria-controls="da-search" aria-expanded="false" aria-label="Ara (kısayol: /)">{{icon_search}}</button>
+      <button class="da-iconbtn da-theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Açık temaya geç">{{icon_moon}}{{icon_sun}}</button>
+      <a class="da-btn da-btn--primary da-btn--sm da-btn--newsletter" href="{{nl_href}}">Bülten<span class="da-btn__arrow">{{icon_arrow}}</span></a>
+      <button class="da-iconbtn da-burger" type="button" data-open="da-mobile-menu" aria-controls="da-mobile-menu" aria-expanded="false" aria-label="Menüyü aç">{{icon_menu}}</button>
+    </div>
+  </div>
+</header>
+
+<!-- Arama katmanı (tam ekran) — get_search_form() -->
+<div class="da-overlay" id="da-search" role="dialog" aria-modal="true" aria-label="Sitede ara" aria-hidden="true" hidden>
+  <div class="da-overlay__bar">
+    <span class="da-eyebrow">Arama</span>
+    <button class="da-iconbtn" type="button" data-close aria-label="Aramayı kapat">{{icon_close}}</button>
+  </div>
+  <div class="da-overlay__body">
+    <form class="da-search-form" role="search" action="{{base}}search.html" method="get"><!-- esc_url(home_url('/')) -->
+      <label class="da-sr" for="da-search-input">Aranacak kelime</label>
+      <input id="da-search-input" type="search" name="s" placeholder="Haber, yazar ya da konu ara" autocomplete="off" data-autofocus>
+      <button type="submit" aria-label="Ara">{{icon_search}}</button>
+    </form>
+    <p class="da-eyebrow da-mt-40">Popüler aramalar</p>
+    <div class="da-chips da-mt-16">
+      <a class="da-chip" href="{{base}}search.html?s=yapay%20zek%C3%A2">Yapay zekâ</a>
+      <a class="da-chip" href="{{base}}search.html?s=Nvidia">Nvidia</a>
+      <a class="da-chip" href="{{base}}search.html?s=Spotify">Spotify</a>
+      <a class="da-chip" href="{{base}}search.html?s=GTA">GTA 6</a>
+      <a class="da-chip" href="{{base}}search.html?s=Instagram">Instagram</a>
+      <a class="da-chip" href="{{base}}search.html?s=SpaceX">SpaceX</a>
+    </div>
+  </div>
+</div>
+
+<!-- Mobil menü (tam ekran) — wp_nav_menu(['theme_location'=>'primary', 'walker'=>new DA_Mobile_Walker]) -->
+<div class="da-overlay" id="da-mobile-menu" role="dialog" aria-modal="true" aria-label="Menü" aria-hidden="true" hidden>
+  <div class="da-overlay__bar">
+    <a class="da-brand" href="{{base}}index.html"><img class="da-brand__logo" src="{{base}}assets/img/brand/digital-age-logo.png" width="36" height="36" alt="Digital Age" style="width:36px;height:36px"></a>
+    <button class="da-iconbtn" type="button" data-close aria-label="Menüyü kapat">{{icon_close}}</button>
+  </div>
+  <nav class="da-mnav" aria-label="Mobil menü">
+    <ul class="menu">
+      <li class="menu-item menu-item-has-children">
+        <details>
+          <summary>Teknoloji {{icon_plus}}</summary>
+          <ul class="sub-menu">
+            <li class="menu-item"><a href="{{base}}category.html">Tümü</a></li>
+            {{mega_cats_plain}}
+          </ul>
+        </details>
+      </li>
+      <li class="menu-item menu-item-has-children">
+        <details>
+          <summary>Kültür {{icon_plus}}</summary>
+          <ul class="sub-menu">
+            <li class="menu-item"><a href="{{base}}category.html">Tümü</a></li>
+            {{culture_mobile}}
+          </ul>
+        </details>
+      </li>
+      <li class="menu-item"><a href="{{base}}category.html">İş Dünyası</a></li>
+      <li class="menu-item"><a href="{{base}}category.html">Etkinlikler</a></li>
+      <li class="menu-item"><a href="{{base}}authors.html">Yazarlar</a></li>
+    </ul>
+    <div class="da-mnav__foot">
+      <a class="da-btn da-btn--primary da-btn--block" href="{{nl_href}}" data-close>Bültene abone ol<span class="da-btn__arrow">{{icon_arrow}}</span></a>
+      <button class="da-btn da-btn--block" type="button" data-theme-toggle aria-pressed="false">Tema: koyu / açık</button>
+      {{social_boxed}}
+    </div>
+  </nav>
+</div>
+<!-- /PARÇA: header.html -->

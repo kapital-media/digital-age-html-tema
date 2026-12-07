@@ -1,0 +1,12 @@
+<!-- PARÇA: card-video.html → template-parts/card-video.php · video kartı (post format: video) -->
+<article class="da-card da-card--video{{video_mod}} da-reveal">
+  <div class="da-media">{{img}}
+    <span class="da-play" aria-hidden="true">{{icon_play}}</span>
+    <span class="da-duration"><span class="da-sr">Süre: </span>{{duration}}</span><!-- get_post_meta(get_the_ID(),'da_video_duration',true) -->
+  </div>
+  <div class="da-card__body">
+    <a class="da-tag" href="{{cat_url}}">{{cat}}</a>
+    <{{h}} class="da-card__title"><a class="da-card__link" href="{{url}}">{{title}}</a></{{h}}>
+    <p class="da-meta"><time datetime="{{date_iso}}">{{date}}</time></p>
+  </div>
+</article>

@@ -1,0 +1,23 @@
+{
+  "_aciklama": "Reklam ayarları. enabled: sitenin varsayılan reklam durumu (true = açık). placements: her alanı ayrı ayrı açıp kapatır (false = o alan sayfaya hiç basılmaz). Değiştirdikten sonra `node tools/build.mjs`. Tarayıcıda anlık deneme: adrese ?reklam=kapat / ?reklam=ac / ?reklam=sifirla ekleyin. WordPress'te bu dosyanın yerini Özelleştir → Reklamlar paneli alır.",
+  "enabled": true,
+  "placements": {
+    "header": true,
+    "home_billboard": true,
+    "home_mid": true,
+    "home_side": true,
+    "cat_band": true,
+    "cat_side": true,
+    "archive_side": true,
+    "single_side_top": true,
+    "single_side_sticky": true,
+    "single_incontent": true,
+    "mobile_sticky": true
+  },
+  "advertorial": {
+    "_aciklama": "Advertorial etiketli haberin sırası (1'den başlar; sayı ya da dizi, ör. [1, 7]; 0 = yok). Reklam aç/kapa bunu etkilemez; içerik olduğu için yerinde kalır.",
+    "hero_side": 2,
+    "hero_row": 1,
+    "home_grid": 3
+  }
+}

@@ -1,0 +1,9 @@
+<!-- PARÇA: section-head.html → template-parts/section-head.php · mono üstlük + Pixel başlık + "Tümü →" -->
+<div class="da-shead">
+  <div>
+    <p class="da-eyebrow">{{eyebrow}}</p>
+    <h2 class="da-shead__title" id="{{id}}">{{title}}</h2>
+    {{#if desc}}<p class="da-shead__desc">{{desc}}</p>{{/if desc}}
+  </div>
+  {{#if more_url}}<a class="da-link-arrow" href="{{more_url}}">{{more_label}} {{icon_arrow}}</a>{{/if more_url}}
+</div>
