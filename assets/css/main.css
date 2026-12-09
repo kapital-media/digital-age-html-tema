@@ -631,8 +631,6 @@ a.page-numbers:hover { color: var(--fg); background: var(--panel); position: rel
 .da-card--lead { gap: 0; height: 100%; }
 .da-card--lead .da-card__body { padding: clamp(20px, 2.2vw, 32px); gap: 14px; flex: 1; }
 .da-card--lead .da-card__title { font-size: clamp(30px, 3.4vw, 48px); line-height: 1.08; letter-spacing: -.03em; font-weight: 600; max-width: 22ch; }
-/* Anasayfa manşet başlığı: bölüm başlıklarıyla (ör. Teknoloji) aynı piksel font */
-.da-hero .da-card--lead .da-card__title { font-family: var(--font-pixel); font-weight: 400; letter-spacing: 0; line-height: 1.04; }
 .da-card--lead .da-card__excerpt { font-size: 18px; max-width: 62ch; }
 .da-card--lead .da-byline { margin-top: auto; padding-top: 6px; }
 
