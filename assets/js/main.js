@@ -40,8 +40,10 @@
     applyTheme(next);
     try { localStorage.setItem(THEME_KEY, next); } catch (err) { /* gizli mod */ }
   });
+  /* Cihazın koyu/açık ayarı değişince yalnızca "tarayıcıya göre" modunda izlenir
+     (<html data-theme-mode="dark|light|auto">; WP: Ayarlar → Genel → Sitenin varsayılan görünümü) */
   mqLight.addEventListener && mqLight.addEventListener('change', function (e) {
-    if (!storedTheme()) applyTheme(e.matches ? 'light' : 'dark');
+    if (!storedTheme() && (root.getAttribute('data-theme-mode') || 'auto') === 'auto') applyTheme(e.matches ? 'light' : 'dark');
   });
 
   /* 2 ── Yapışkan header (kaydırınca 56px'e küçülür) + okuma ilerlemesi ── */
@@ -303,19 +305,30 @@
   });
   adsState();
 
-  /* 12 ── Bülten formu (statik şablonda yalnızca istemci doğrulaması) ─── */
+  /* 12 ── Bülten formu: istemci doğrulaması; form data-remote taşıyorsa e-posta, sayfadan
+     ayrılmadan form adresine gönderilir (WP: Joinbox — yanıt başka alan adından geldiği için
+     okunamaz, no-cors ile gönderilir). data-field: e-posta alanının sağlayıcıdaki adı. */
   $$('[data-newsletter]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var email = $('input[type="email"]', form);
       var consent = $('input[type="checkbox"]', form);
       var msg = $('.da-newsletter__msg', form);
+      var btn = $('button[type="submit"]', form);
       var ok = email && email.checkValidity() && email.value.trim() !== '';
       email && email.setAttribute('aria-invalid', String(!ok));
       if (!ok) { msg.textContent = 'Geçerli bir e-posta adresi yazın.'; email.focus(); return; }
       if (consent && !consent.checked) { msg.textContent = 'Devam etmek için KVKK aydınlatma metnini onaylayın.'; consent.focus(); return; }
-      msg.textContent = 'Teşekkürler. Onay e-postasını gelen kutunuzda bulacaksınız.';
-      form.reset();
+      var done = function () { msg.textContent = 'Teşekkürler, e-bülten listemize kaydoldunuz.'; form.reset(); if (btn) btn.disabled = false; };
+      if (!form.hasAttribute('data-remote') || !window.fetch) { done(); return; }
+      var body = new URLSearchParams();
+      body.append(form.getAttribute('data-field') || email.name, email.value.trim());
+      if (btn) btn.disabled = true;
+      msg.textContent = 'Gönderiliyor…';
+      fetch(form.action, { method: 'POST', mode: 'no-cors', body: body }).then(done, function () {
+        msg.textContent = 'Kayıt sırasında bir sorun oluştu. Lütfen biraz sonra tekrar deneyin.';
+        if (btn) btn.disabled = false;
+      });
     });
   });
 
